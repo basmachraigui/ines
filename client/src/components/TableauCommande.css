@@ -1,0 +1,43 @@
+.tableau {
+  width: 95%;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fdf6f0; 
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: 'Georgia', serif;
+}
+
+.tableau table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tableau td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #5a5aef;
+}
+
+.tableau .tt {
+  background-color: #5a5aef;
+  color: white;
+  font-weight: bold;
+}
+
+.tableau tr:nth-child(even) {
+  background-color: #f7e8dc;
+}
+
+.tableau tr:hover {
+  background-color: #f1d3b3;
+  transition: 0.3s;
+}
+
+.tableau img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #5a5aef;
+}

@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.page-bg {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #d0d6eb, #cfc9ed);
+}
+
+
+.btn-primary {
+  background-color: #0928f2 !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 10px 24px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.5px !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 12px linear-gradient(135deg, #2f06b7, #0066ff) !important;
+}
+
+.btn-primary:hover {
+  background-color: #4d3af5 !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 16px rgba(109, 76, 65, 0.45) !important;
+}
+
+.btn-primary:active {
+  transform: translateY(0px) !important;
+}
+
+
+.offcanvas {
+  border-radius: 15px 0 0 15px !important;
+}
+
+.offcanvas-header {
+  background-color: #3232f3 !important;
+  color: white !important;
+  border-radius: 15px 0 0 0 !important;
+}
+
+.offcanvas-title {
+  font-weight: 700 !important;
+  font-size: 1.3rem !important;
+}
+
+.offcanvas-header .btn-close {
+  filter: invert(1) !important;
+}
+
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #3232f3 !important;
+  box-shadow: 0 0 0 0.2rem rgba(109, 76, 65, 0.25) !important;
+}
+
+.form-label {
+  font-weight: 600 !important;
+  color: #3232f3 !important;
+}
+
+
+.btn-secondary {
+  background-color: #d4cfd6 !important;
+  border: none !important;
+  color: #3232f3 !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  transition: all 0.3s ease !important;
+}
+
+.btn-secondary:hover {
+  background-color: #101cf1 !important;
+  color: #00bfff !important;
+}

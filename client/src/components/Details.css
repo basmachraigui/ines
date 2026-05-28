@@ -1,0 +1,138 @@
+.details {
+  min-height: 100vh;
+  padding: 60px 8%;
+  background: linear-gradient(to bottom, #fff, #fff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  font-family: "Poppins", sans-serif;
+  flex-wrap: wrap;
+}
+
+.left1 {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.left1 img {
+  width: 430px;
+  max-width: 100%;
+  border-radius: 24px;
+  object-fit: cover;
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.12);
+  border: 4px solid #fff;
+}
+
+.right1 {
+  flex: 1;
+  max-width: 520px;
+  background: rgba(255, 255, 255, 0.92);
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+.right1 h1 {
+  font-size: 38px;
+  color:#3232f3;
+  margin-bottom: 15px;
+}
+
+.right1 p {
+  font-size: 17px;
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.right1 h5 {
+  font-size: 20px;
+  color: #3102ef;
+  margin: 14px 0;
+}
+
+.right1 h3 {
+  font-size: 18px;
+  color: #0d0d0d;
+  margin: 18px 0 8px;
+}
+
+
+.quantity-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 22px 0;
+}
+
+.quantity-row button {
+  width: 46px;
+  height: 46px;
+  min-width: 46px;
+  border: none;
+  border-radius: 50%;
+  background: #7660f4;
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.quantity-row button:hover {
+  background: #7660f4;
+  transform: scale(1.06);
+}
+
+.quantity-row input {
+  width: 70px;
+  height: 44px;
+  border-radius: 12px;
+  border: 2px solid #eadccf;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+
+.right1 input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid #6c45f9;
+  border-radius: 14px;
+  outline: none;
+  font-size: 16px;
+  margin-bottom: 10px;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+.right1 input:focus {
+  border-color: #6c45f9;
+}
+
+/* COMMANDER BUTTON */
+.right1 > button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 16px;
+  border: none;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #7660f4, #7660f4);
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.right1 > button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 20px rgba(111, 78, 55, 0.25);
+}
